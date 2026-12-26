@@ -511,7 +511,7 @@ p {
 .hero-bg {
   position: absolute;
   inset: 0;
-  background-image: url("assets/images/hero-technician.jpg");
+  background-image: url("hero-technician.webp");
   background-size: cover;
   background-position: 68% 20%;
   background-repeat: no-repeat;
