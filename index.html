@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="QuickSahayak is an AI-powered smart home service platform that helps identify household problems, estimate indicative costs, and match you with trusted local professionals." />
+  <title>QuickSahayak — AI-Powered Smart Home Service Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Skip link for keyboard accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ======================== NAVIGATION ======================== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#top" class="brand" aria-label="QuickSahayak Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="36" height="36" rx="10" fill="url(#qs-logo-grad)" />
+            <path d="M9.5 17.8L18 10.5L26.5 17.8" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M12.5 16.5V24.5C12.5 25.0523 12.9477 25.5 13.5 25.5H22.5C23.0523 25.5 23.5 25.0523 23.5 24.5V16.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" />
+            <path d="M18 16L18.95 18.65L21.6 19.6L18.95 20.55L18 23.2L17.05 20.55L14.4 19.6L17.05 18.65L18 16Z" fill="#7DD3FC" />
+            <defs>
+              <linearGradient id="qs-logo-grad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#1D63ED" />
+                <stop offset="1" stop-color="#0B2A63" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Quick<span>Sahayak</span></span>
+          <span class="brand-tag">Smart Home AI</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#ai-assistant">AI Assistant</a>
+        <a href="#services">Services</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#professionals">Professionals</a>
+        <a href="#reviews">Reviews</a>
+      </nav>
+
+      <div class="nav-actions">
+        <span class="demo-chip" title="Frontend prototype using sample data">Demo Preview</span>
+        <button type="button" class="btn btn-primary btn-sm" data-scroll-to="ai-input">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z" />
+          </svg>
+          Ask AI Assistant
+        </button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#ai-assistant" class="mobile-link">AI Assistant</a>
+      <a href="#services" class="mobile-link">Services</a>
+      <a href="#how-it-works" class="mobile-link">How It Works</a>
+      <a href="#professionals" class="mobile-link">Professionals</a>
+      <a href="#why-us" class="mobile-link">Why QuickSahayak</a>
+      <a href="#reviews" class="mobile-link">Reviews</a>
+      <div class="mobile-drawer-footer">
+        <span class="demo-chip">Interactive Frontend Demo</span>
+        <button type="button" class="btn btn-primary btn-block" data-scroll-to="ai-input">Ask AI Assistant</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ======================== HERO SECTION ======================== -->
+    <section class="hero" id="top">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-grid-accent" aria-hidden="true"></div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>AI-Powered Home Diagnostics</span>
+            <span class="badge-divider" aria-hidden="true"></span>
+            <span class="badge-subtle">Simulated Demo</span>
+          </div>
+
+          <h1 class="hero-title">
+            Your Home Problems,<br />
+            <span class="text-gradient-light">Solved Smarter with AI.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Describe your household problem and let QuickSahayak help you identify the right service professional, understand possible solutions and find trusted local experts.
+          </p>
+
+          <!-- Interactive AI Problem Input Box -->
+          <form class="hero-prompt-box" id="heroPromptForm" novalidate>
+            <div class="prompt-input-row">
+              <span class="prompt-ai-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z" />
+                </svg>
+              </span>
+              <label for="heroProblemInput" class="sr-only">Describe your household problem</label>
+              <input
+                type="text"
+                id="heroProblemInput"
+                class="prompt-input"
+                placeholder="e.g., Water is dripping slowly under my kitchen sink..."
+                autocomplete="off"
+              />
+              <button type="submit" class="btn btn-primary prompt-submit">
+                Analyze
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14" /><path d="M13 5l7 7-7 7" />
+                </svg>
+              </button>
+            </div>
+            <div class="prompt-suggestions" aria-label="Example problems">
+              <span class="suggestions-label">Try:</span>
+              <button type="button" class="prompt-chip" data-example="Water is dripping slowly under my kitchen sink pipe.">Leaking sink</button>
+              <button type="button" class="prompt-chip" data-example="My bedroom split AC is running but not cooling the room.">AC not cooling</button>
+              <button type="button" class="prompt-chip" data-example="The MCB circuit breaker keeps tripping whenever we switch on the geyser.">Breaker tripping</button>
+            </div>
+          </form>
+
+          <!-- Primary & Secondary Hero CTAs -->
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary btn-lg" data-scroll-to="ai-input">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z" />
+              </svg>
+              Ask AI Assistant
+            </button>
+            <a href="#services" class="btn btn-glass btn-lg">
+              Explore Services
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 9l6 6 6-6" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="hero-highlight-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" /><polyline points="22 4 12 14.01 9 11.01" /></svg>
+              <span>Smart Issue Triage</span>
+            </div>
+            <div class="hero-highlight-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /></svg>
+              <span>Curated Local Experts</span>
+            </div>
+            <div class="hero-highlight-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="1" x2="12" y2="23" /><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" /></svg>
+              <span>Indicative Cost Estimates</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Floating AI Recommendation Card -->
+        <aside class="hero-ai-card" aria-label="Example AI assistant recommendation">
+          <div class="ai-card-header">
+            <div class="ai-card-brand">
+              <span class="ai-orb" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z" />
+                </svg>
+              </span>
+              <div>
+                <strong>QuickSahayak AI</strong>
+                <span>Example Diagnostic Card</span>
+              </div>
+            </div>
+            <span class="status-pill" id="heroCardUrgency">Medium Priority</span>
+          </div>
+
+          <div class="ai-card-query">
+            <span class="ai-label">User Description</span>
+            <p id="heroCardQuery">“Water is dripping slowly from the pipe beneath my kitchen sink.”</p>
+          </div>
+
+          <div class="ai-card-result">
+            <div class="result-badge-row">
+              <span class="result-tag">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                Sample Detection
+              </span>
+              <span class="confidence-pill" id="heroCardConfidence">94% match</span>
+            </div>
+            <p class="ai-card-headline" id="heroCardTitle">
+              Possible plumbing issue detected – Recommended service: Plumber.
+            </p>
+            <div class="ai-card-metrics">
+              <div>
+                <span>Estimated Range</span>
+                <strong id="heroCardEstimate">₹450 – ₹1,200</strong>
+              </div>
+              <div>
+                <span>Likely Cause</span>
+                <strong id="heroCardCause">Loose P-trap / washer</strong>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" class="ai-card-cta" id="heroCardOpenBtn">
+            <span>Open full interactive preview</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="M13 5l7 7-7 7" /></svg>
+          </button>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ======================== AI CAPABILITIES STRIP ======================== -->
+    <section class="capabilities-section" aria-label="Core AI capabilities">
+      <div class="container">
+        <div class="capabilities-grid">
+          <div class="cap-item reveal">
+            <div class="cap-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 1.98-3A2.5 2.5 0 0 1 9.5 2Z" /><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-1.98-3A2.5 2.5 0 0 0 14.5 2Z" /></svg>
+            </div>
+            <h3>Problem Detection</h3>
+            <p>Turns everyday descriptions into structured diagnostic clues.</p>
+          </div>
+          <div class="cap-item reveal">
+            <div class="cap-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3" /><path d="M12 2v3" /><path d="M12 19v3" /><path d="m4.93 4.93 2.12 2.12" /><path d="m16.95 16.95 2.12 2.12" /><path d="M2 12h3" /><path d="M19 12h3" /><path d="m4.93 19.07 2.12-2.12" /><path d="m16.95 7.05 2.12-2.12" /></svg>
+            </div>
+            <h3>Smart Recommendations</h3>
+            <p>Points you to the exact service trade instead of guesswork.</p>
+          </div>
+          <div class="cap-item reveal">
+            <div class="cap-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M22 21v-2a4 4 0 0 0-3-3.87" /><path d="M16 3.13a4 4 0 0 1 0 7.75" /></svg>
+            </div>
+            <h3>Intelligent Matching</h3>
+            <p>Surfaces sample local specialists aligned to your issue type.</p>
+          </div>
+          <div class="cap-item reveal">
+            <div class="cap-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2" /><line x1="2" y1="10" x2="22" y2="10" /></svg>
+            </div>
+            <h3>Cost Estimation</h3>
+            <p>Shows indicative price ranges before you request a visit.</p>
+          </div>
+          <div class="cap-item reveal">
+            <div class="cap-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2" /><line x1="16" y1="2" x2="16" y2="6" /><line x1="8" y1="2" x2="8" y2="6" /><line x1="3" y1="10" x2="21" y2="10" /><path d="m9 16 2 2 4-4" /></svg>
+            </div>
+            <h3>Easy Booking</h3>
+            <p>Pick a preferred time slot and confirm in a few clicks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== AI ASSISTANT PREVIEW STUDIO ======================== -->
+    <section class="section ai-studio-section" id="ai-assistant">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-eyebrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z" /></svg>
+            Interactive AI Assistant Preview
+          </span>
+          <h2 class="section-title">From Symptom to Right Expert in Seconds</h2>
+          <p class="section-subtitle">
+            Test the guided problem analyzer below. Enter any household issue to preview how QuickSahayak categorizes the problem, suggests safe first steps, estimates indicative cost, and recommends a specialist.
+          </p>
+        </div>
+
+        <div class="studio-shell reveal">
+          <!-- Left Pane: Input Controls -->
+          <div class="studio-pane studio-input-pane">
+            <div class="pane-topbar">
+              <div class="pane-title-group">
+                <span class="pane-dot dot-blue"></span>
+                <h3>Describe Your Problem</h3>
+              </div>
+              <span class="sim-badge">Client-Side Demo</span>
+            </div>
+
+            <div class="field-group">
+              <label for="ai-input" class="field-label">What seems to be going wrong at home?</label>
+              <textarea
+                id="ai-input"
+                class="studio-textarea"
+                rows="4"
+                placeholder="Example: Water is leaking steadily from the pipe under my kitchen sink and pooling inside the cabinet..."
+              >Water is dripping slowly from the pipe beneath my kitchen sink and leaving moisture inside the cabinet.</textarea>
+            </div>
+
+            <div class="studio-row">
+              <div class="field-group">
+                <label for="roomSelect" class="field-label">Room / Area</label>
+                <select id="roomSelect" class="studio-select">
+                  <option value="Kitchen">Kitchen</option>
+                  <option value="Bathroom">Bathroom</option>
+                  <option value="Living Room">Living Room</option>
+                  <option value="Bedroom">Bedroom</option>
+                  <option value="Laundry / Utility">Laundry / Utility</option>
+                  <option value="Hallway / Main Panel">Hallway / Main Panel</option>
+                </select>
+              </div>
+              <div class="field-group">
+                <span class="field-label">How urgent is it?</span>
+                <div class="urgency-toggle" role="group" aria-label="Select urgency level">
+                  <button type="button" class="urg-btn" data-urgency="Routine">Routine</button>
+                  <button type="button" class="urg-btn active" data-urgency="Soon">Soon</button>
+                  <button type="button" class="urg-btn" data-urgency="Urgent">Urgent</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Preset Scenario Buttons -->
+            <div class="field-group">
+              <span class="field-label">Quick Sample Scenarios</span>
+              <div class="scenario-chips">
+                <button type="button" class="scenario-chip active" data-scenario="plumbing">Sink Leak</button>
+                <button type="button" class="scenario-chip" data-scenario="electrical">MCB Tripping</button>
+                <button type="button" class="scenario-chip" data-scenario="hvac">AC Not Cooling</button>
+                <button type="button" class="scenario-chip" data-scenario="appliance">Washer Issue</button>
+                <button type="button" class="scenario-chip" data-scenario="carpentry">Cabinet Hinge</button>
+                <button type="button" class="scenario-chip" data-scenario="cleaning">Deep Clean</button>
+              </div>
+            </div>
+
+            <!-- Optional Image Preview (Local only) -->
+            <div class="upload-box" id="uploadBox">
+              <input type="file" id="issuePhotoInput" accept="image/*" hidden />
+              <div class="upload-content" id="uploadPlaceholder">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" ry="2" /><circle cx="8.5" cy="8.5" r="1.5" /><polyline points="21 15 16 10 5 21" /></svg>
+                <div>
+                  <strong>Attach optional photo preview</strong>
+                  <span>Stays in your browser — sample demo does not upload images</span>
+                </div>
+              </div>
+              <div class="upload-preview" id="uploadPreview" hidden>
+                <img id="uploadPreviewImg" alt="Uploaded issue preview" />
+                <div class="upload-preview-meta">
+                  <strong id="uploadFileName">issue-photo.jpg</strong>
+                  <span>Local preview attached (visual AI not active in demo)</span>
+                </div>
+                <button type="button" class="upload-remove" id="removePhotoBtn" aria-label="Remove photo">&times;</button>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-primary btn-lg btn-block" id="analyzeBtn">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z" /></svg>
+              Run Sample AI Diagnosis
+            </button>
+          </div>
+
+          <!-- Right Pane: Structured AI Diagnostic Output -->
+          <div class="studio-pane studio-output-pane" aria-live="polite">
+            <div class="pane-topbar">
+              <div class="pane-title-group">
+                <span class="pane-dot dot-sky"></span>
+                <h3>Diagnostic Summary</h3>
+              </div>
+              <span class="sim-timestamp" id="analysisTimestamp">Sample Preview Ready</span>
+            </div>
+
+            <!-- Subtle Scanning Loader -->
+            <div class="scan-loader" id="scanLoader" hidden>
+              <div class="scan-ring" aria-hidden="true"></div>
+              <p>Matching keywords against sample home-service knowledge base…</p>
+            </div>
+
+            <!-- Output Content -->
+            <div class="diagnostic-content" id="diagnosticContent">
+              <div class="diag-banner">
+                <div>
+                  <span class="diag-category-label" id="diagCategoryLabel">Plumbing · Kitchen</span>
+                  <h4 class="diag-title" id="diagTitle">Possible under-sink trap or seal leak</h4>
+                  <p class="diag-service-line">Recommended service: <strong id="diagService">Plumber</strong></p>
+                </div>
+                <span class="priority-badge priority-medium" id="diagPriority">Medium Priority</span>
+              </div>
+
+              <!-- Sample Confidence Bar -->
+              <div class="confidence-block">
+                <div class="confidence-labels">
+                  <span>Sample Match Score</span>
+                  <strong id="diagConfidenceText">94%</strong>
+                </div>
+                <div class="confidence-track">
+                  <div class="confidence-fill" id="diagConfidenceBar" style="width: 94%;"></div>
+                </div>
+              </div>
+
+              <div class="diag-two-col">
+                <div class="diag-subcard">
+                  <h5>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><line x1="12" y1="8" x2="12" y2="12" /><line x1="12" y1="16" x2="12.01" y2="16" /></svg>
+                    Possible Causes
+                  </h5>
+                  <ul id="diagCauses">
+                    <li>Loose P-trap slip nut or worn rubber washer</li>
+                    <li>Small crack in drain pipe joint or coupling</li>
+                    <li>High water pressure around supply valve</li>
+                  </ul>
+                </div>
+
+                <div class="diag-subcard">
+                  <h5>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /><polyline points="9 12 11 14 15 10" /></svg>
+                    Safe Quick Checks
+                  </h5>
+                  <ul id="diagTips">
+                    <li>Place a dry bowl or towel below the drip</li>
+                    <li>Close the angle shut-off valve gently if leaking fast</li>
+                    <li>Avoid overtightening PVC fittings by hand</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Indicative Cost Estimate -->
+              <div class="cost-card">
+                <div class="cost-header">
+                  <span>Indicative Service Cost Estimate</span>
+                  <strong class="cost-total" id="diagCostTotal">₹450 – ₹1,200</strong>
+                </div>
+                <div class="cost-breakdown" id="diagCostBreakdown">
+                  <div><span>Inspection / Visit</span><strong>₹199</strong></div>
+                  <div><span>Typical Labor</span><strong>₹250 – ₹650</strong></div>
+                  <div><span>Minor Parts (if needed)</span><strong>₹150 – ₹350</strong></div>
+                </div>
+              </div>
+
+              <!-- Matched Local Specialist -->
+              <div class="matched-pro-card">
+                <img id="diagProImg" src="assets/images/pro-2.jpg" alt="Matched plumbing specialist" class="matched-pro-avatar" />
+                <div class="matched-pro-info">
+                  <span class="matched-tag">Top Sample Match · <span id="diagProEta">Est. 45 min slot</span></span>
+                  <strong id="diagProName">Rajesh Verma</strong>
+                  <span class="matched-pro-meta" id="diagProMeta">Master Plumber · 4.9 ★ · 11 yrs exp</span>
+                </div>
+                <button type="button" class="btn btn-primary btn-sm" id="diagBookBtn">Book Expert</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="demo-disclaimer-bar reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><line x1="12" y1="16" x2="12" y2="12" /><line x1="12" y1="8" x2="12.01" y2="8" /></svg>
+          <span><strong>Transparent Demo Note:</strong> This interactive preview runs entirely in your browser using sample keyword rules and mock data. No live AI API, database, or backend server is connected in this frontend build.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== SERVICE CATEGORIES ======================== -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <span class="section-eyebrow">Popular Service Categories</span>
+            <h2 class="section-title">Everyday Home Care, Powered by Smart Triage</h2>
+          </div>
+          <div class="filter-pills" role="tablist" aria-label="Filter service categories">
+            <button type="button" class="filter-pill active" data-filter="all">All Services</button>
+            <button type="button" class="filter-pill" data-filter="repairs">Core Repairs</button>
+            <button type="button" class="filter-pill" data-filter="appliances">Climate &amp; Appliances</button>
+            <button type="button" class="filter-pill" data-filter="care">Care &amp; Woodwork</button>
+          </div>
+        </div>
+
+        <div class="services-grid">
+          <!-- Plumbing -->
+          <article class="service-card reveal" data-category="repairs">
+            <div class="service-image-wrap">
+              <img src="assets/images/service-plumbing.jpg" alt="Professional plumber inspecting a modern kitchen sink faucet" loading="lazy" />
+              <span class="service-price-tag">From ₹450</span>
+            </div>
+            <div class="service-body">
+              <div class="service-meta-row">
+                <span class="service-cat-badge">Plumbing</span>
+                <span class="service-ai-hint">AI Triage Enabled</span>
+              </div>
+              <h3>Plumbing &amp; Leak Repair</h3>
+              <p>Sink drips, choked drains, faucet replacements, flush cistern issues, and concealed pipe inspections.</p>
+              <div class="service-footer">
+                <button type="button" class="btn-link" data-try-scenario="plumbing">Try AI Check →</button>
+                <button type="button" class="btn btn-outline btn-xs" data-book-service="Plumbing & Leak Repair" data-book-cost="₹450 – ₹1,200">Book</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Electrical -->
+          <article class="service-card reveal" data-category="repairs">
+            <div class="service-image-wrap">
+              <img src="assets/images/service-electrical.jpg" alt="Licensed electrician testing a modern home electrical breaker panel" loading="lazy" />
+              <span class="service-price-tag">From ₹399</span>
+            </div>
+            <div class="service-body">
+              <div class="service-meta-row">
+                <span class="service-cat-badge">Electrical</span>
+                <span class="service-ai-hint">AI Triage Enabled</span>
+              </div>
+              <h3>Electrical &amp; Wiring Safety</h3>
+              <p>MCB tripping diagnosis, smart switchboards, ceiling fans, lighting installations, and inverter wiring.</p>
+              <div class="service-footer">
+                <button type="button" class="btn-link" data-try-scenario="electrical">Try AI Check →</button>
+                <button type="button" class="btn btn-outline btn-xs" data-book-service="Electrical & Wiring Safety" data-book-cost="₹399 – ₹1,400">Book</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- HVAC / AC -->
+          <article class="service-card reveal" data-category="appliances">
+            <div class="service-image-wrap">
+              <img src="assets/images/service-hvac.jpg" alt="HVAC technician servicing a wall-mounted split air conditioner" loading="lazy" />
+              <span class="service-price-tag">From ₹599</span>
+            </div>
+            <div class="service-body">
+              <div class="service-meta-row">
+                <span class="service-cat-badge">AC &amp; HVAC</span>
+                <span class="service-ai-hint">AI Triage Enabled</span>
+              </div>
+              <h3>AC Servicing &amp; Cooling</h3>
+              <p>Foam-jet cleaning, cooling diagnostics, thermostat calibration, water leakage fixes, and gas pressure checks.</p>
+              <div class="service-footer">
+                <button type="button" class="btn-link" data-try-scenario="hvac">Try AI Check →</button>
+                <button type="button" class="btn btn-outline btn-xs" data-book-service="AC Servicing & Cooling" data-book-cost="₹599 – ₹2,100">Book</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Appliances -->
+          <article class="service-card reveal" data-category="appliances">
+            <div class="service-image-wrap">
+              <img src="assets/images/service-appliance.jpg" alt="Appliance specialist diagnosing a modern front-load washing machine" loading="lazy" />
+              <span class="service-price-tag">From ₹499</span>
+            </div>
+            <div class="service-body">
+              <div class="service-meta-row">
+                <span class="service-cat-badge">Appliances</span>
+                <span class="service-ai-hint">AI Triage Enabled</span>
+              </div>
+              <h3>Appliance Diagnostics</h3>
+              <p>Washing machines, refrigerators, microwaves, water purifiers, and chimneys serviced at your doorstep.</p>
+              <div class="service-footer">
+                <button type="button" class="btn-link" data-try-scenario="appliance">Try AI Check →</button>
+                <button type="button" class="btn btn-outline btn-xs" data-book-service="Appliance Diagnostics" data-book-cost="₹499 – ₹1,800">Book</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Carpentry -->
+          <article class="service-card reveal" data-category="care">
+            <div class="service-image-wrap">
+              <img src="assets/images/service-carpentry.jpg" alt="Skilled carpenter adjusting a modern oak kitchen cabinet hinge" loading="lazy" />
+              <span class="service-price-tag">From ₹399</span>
+            </div>
+            <div class="service-body">
+              <div class="service-meta-row">
+                <span class="service-cat-badge">Carpentry</span>
+                <span class="service-ai-hint">AI Triage Enabled</span>
+              </div>
+              <h3>Carpentry &amp; Fixtures</h3>
+              <p>Loose hinges, modular drawer channels, smart door locks, curtain rods, shelving, and furniture assembly.</p>
+              <div class="service-footer">
+                <button type="button" class="btn-link" data-try-scenario="carpentry">Try AI Check →</button>
+                <button type="button" class="btn btn-outline btn-xs" data-book-service="Carpentry & Fixtures" data-book-cost="₹399 – ₹1,500">Book</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Deep Cleaning -->
+          <article class="service-card reveal" data-category="care">
+            <div class="service-image-wrap">
+              <img src="assets/images/service-cleaning.jpg" alt="Home deep-cleaning specialist sanitizing a modern kitchen island" loading="lazy" />
+              <span class="service-price-tag">From ₹799</span>
+            </div>
+            <div class="service-body">
+              <div class="service-meta-row">
+                <span class="service-cat-badge">Deep Cleaning</span>
+                <span class="service-ai-hint">AI Triage Enabled</span>
+              </div>
+              <h3>Home Cleaning &amp; Care</h3>
+              <p>Intensive kitchen degreasing, bathroom descaling, sofa shampooing, and move-in sanitization packages.</p>
+              <div class="service-footer">
+                <button type="button" class="btn-link" data-try-scenario="cleaning">Try AI Check →</button>
+                <button type="button" class="btn btn-outline btn-xs" data-book-service="Home Cleaning & Care" data-book-cost="₹799 – ₹2,800">Book</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== HOW IT WORKS ======================== -->
+    <section class="section how-section" id="how-it-works">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-eyebrow">How QuickSahayak Works</span>
+          <h2 class="section-title">Four Simple Steps to a Smarter Fix</h2>
+          <p class="section-subtitle">No more guessing which technician to call or worrying about surprise visit fees.</p>
+        </div>
+
+        <div class="steps-track">
+          <div class="steps-connector" aria-hidden="true"></div>
+
+          <div class="step-card reveal">
+            <div class="step-number">01</div>
+            <div class="step-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" /></svg>
+            </div>
+            <h3>Describe the Problem</h3>
+            <p>Type your issue in plain language—no technical terms needed. Pick the room and urgency level.</p>
+          </div>
+
+          <div class="step-card reveal">
+            <div class="step-number">02</div>
+            <div class="step-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z" /></svg>
+            </div>
+            <h3>AI Identifies Likely Cause</h3>
+            <p>QuickSahayak analyzes your symptom clues, suggests safe precautions, and selects the right trade.</p>
+          </div>
+
+          <div class="step-card reveal">
+            <div class="step-number">03</div>
+            <div class="step-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><polyline points="16 11 18 13 22 9" /></svg>
+            </div>
+            <h3>Match &amp; Estimate Cost</h3>
+            <p>View an indicative service price breakdown and compare matched local specialists side by side.</p>
+          </div>
+
+          <div class="step-card reveal">
+            <div class="step-number">04</div>
+            <div class="step-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2" /><line x1="16" y1="2" x2="16" y2="6" /><line x1="8" y1="2" x2="8" y2="6" /><line x1="3" y1="10" x2="21" y2="10" /><path d="m9 16 2 2 4-4" /></svg>
+            </div>
+            <h3>Book Effortlessly</h3>
+            <p>Choose your preferred slot and receive a clean summary ready for the visiting technician.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== FEATURED PROFESSIONALS ======================== -->
+    <section class="section professionals-section" id="professionals">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-eyebrow">Featured Local Professionals · Sample Profiles</span>
+          <h2 class="section-title">Skilled Specialists Ready When You Need Them</h2>
+          <p class="section-subtitle">Illustrative specialist profiles showing how QuickSahayak pairs diagnostic context with verified-style trade expertise.</p>
+        </div>
+
+        <div class="pros-grid">
+          <article class="pro-card reveal">
+            <div class="pro-photo-wrap">
+              <img src="assets/images/pro-1.jpg" alt="Portrait of Daniel Fernandes, Master Electrician" loading="lazy" />
+              <span class="pro-verified-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                Sample Profile
+              </span>
+            </div>
+            <div class="pro-body">
+              <div class="pro-head">
+                <div>
+                  <h3>Daniel Fernandes</h3>
+                  <p class="pro-role">Master Electrician &amp; Safety Specialist</p>
+                </div>
+                <span class="rating-pill">4.9 ★</span>
+              </div>
+              <div class="pro-tags">
+                <span>MCB &amp; Wiring</span>
+                <span>Smart Switches</span>
+                <span>Inverters</span>
+              </div>
+              <div class="pro-stats">
+                <div><span>Experience</span><strong>9 Years</strong></div>
+                <div><span>Zone</span><strong>Indiranagar</strong></div>
+                <div><span>Visit Fee</span><strong>₹199</strong></div>
+              </div>
+              <button type="button" class="btn btn-primary btn-block" data-book-service="Electrical & Wiring Safety" data-book-pro="Daniel Fernandes" data-book-cost="₹399 – ₹1,400">
+                Request Daniel
+              </button>
+            </div>
+          </article>
+
+          <article class="pro-card reveal">
+            <div class="pro-photo-wrap">
+              <img src="assets/images/pro-2.jpg" alt="Portrait of Rajesh Verma, Plumbing Specialist" loading="lazy" />
+              <span class="pro-verified-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                Sample Profile
+              </span>
+            </div>
+            <div class="pro-body">
+              <div class="pro-head">
+                <div>
+                  <h3>Rajesh Verma</h3>
+                  <p class="pro-role">Senior Plumbing &amp; Leak Technician</p>
+                </div>
+                <span class="rating-pill">4.9 ★</span>
+              </div>
+              <div class="pro-tags">
+                <span>Pipe Leaks</span>
+                <span>Drainage</span>
+                <span>Bathroom Fittings</span>
+              </div>
+              <div class="pro-stats">
+                <div><span>Experience</span><strong>11 Years</strong></div>
+                <div><span>Zone</span><strong>Koramangala</strong></div>
+                <div><span>Visit Fee</span><strong>₹199</strong></div>
+              </div>
+              <button type="button" class="btn btn-primary btn-block" data-book-service="Plumbing & Leak Repair" data-book-pro="Rajesh Verma" data-book-cost="₹450 – ₹1,200">
+                Request Rajesh
+              </button>
+            </div>
+          </article>
+
+          <article class="pro-card reveal">
+            <div class="pro-photo-wrap">
+              <img src="assets/images/pro-3.jpg" alt="Portrait of Ananya Sharma, Smart Home and HVAC Engineer" loading="lazy" />
+              <span class="pro-verified-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                Sample Profile
+              </span>
+            </div>
+            <div class="pro-body">
+              <div class="pro-head">
+                <div>
+                  <h3>Ananya Sharma</h3>
+                  <p class="pro-role">HVAC &amp; Smart Appliance Engineer</p>
+                </div>
+                <span class="rating-pill">4.8 ★</span>
+              </div>
+              <div class="pro-tags">
+                <span>Inverter AC</span>
+                <span>Appliances</span>
+                <span>Thermostats</span>
+              </div>
+              <div class="pro-stats">
+                <div><span>Experience</span><strong>8 Years</strong></div>
+                <div><span>Zone</span><strong>HSR Layout</strong></div>
+                <div><span>Visit Fee</span><strong>₹249</strong></div>
+              </div>
+              <button type="button" class="btn btn-primary btn-block" data-book-service="AC Servicing & Cooling" data-book-pro="Ananya Sharma" data-book-cost="₹599 – ₹2,100">
+                Request Ananya
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== WHY CHOOSE QUICKSAHAYAK ======================== -->
+    <section class="section why-section" id="why-us">
+      <div class="container">
+        <div class="why-layout">
+          <div class="why-intro reveal">
+            <span class="section-eyebrow">Why Choose QuickSahayak</span>
+            <h2 class="section-title">Smarter Than Searching a Static Directory</h2>
+            <p class="section-subtitle">
+              Traditional home service apps make you figure out the fault first. QuickSahayak puts intelligent triage at the center—reducing misbooked visits, confusion, and unexpected costs.
+            </p>
+            <div class="why-summary-box">
+              <div class="why-stat">
+                <strong>6</strong>
+                <span>Core Home Service Trades</span>
+              </div>
+              <div class="why-stat">
+                <strong>&lt;10s</strong>
+                <span>Guided Issue Triage Flow</span>
+              </div>
+              <div class="why-stat">
+                <strong>100%</strong>
+                <span>Upfront Cost Transparency</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="why-cards">
+            <div class="why-card reveal">
+              <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z" /></svg></div>
+              <h3>AI-First Diagnosis</h3>
+              <p>Start with the symptom, not a confusing service menu. Our flow recommends the right trade clearly.</p>
+            </div>
+            <div class="why-card reveal">
+              <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="1" x2="12" y2="23" /><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" /></svg></div>
+              <h3>Indicative Price Clarity</h3>
+              <p>Understand inspection, labor, and typical parts ranges before confirming any request.</p>
+            </div>
+            <div class="why-card reveal">
+              <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /><polyline points="9 12 11 14 15 10" /></svg></div>
+              <h3>Safety Guidance First</h3>
+              <p>Receive practical precautions—like shutting off a valve or breaker—before the technician arrives.</p>
+            </div>
+            <div class="why-card reveal">
+              <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></svg></div>
+              <h3>Faster Dispatch Context</h3>
+              <p>Structured diagnostic notes help specialists arrive better prepared with the right tools.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== CUSTOMER TESTIMONIALS ======================== -->
+    <section class="section testimonials-section" id="reviews">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-eyebrow">Homeowner Stories · Sample Content</span>
+          <h2 class="section-title">Designed to Earn Every Homeowner’s Trust</h2>
+          <p class="section-subtitle">Illustrative sample testimonials demonstrating the QuickSahayak user experience.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card reveal">
+            <div class="test-top">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <span class="issue-chip">Kitchen Leak</span>
+            </div>
+            <p class="quote">“I had no idea whether I needed a carpenter or a plumber for moisture inside the cabinet. The assistant narrowed it down to a P-trap leak immediately and gave a realistic price window.”</p>
+            <div class="author">
+              <span class="author-avatar">PK</span>
+              <div>
+                <strong>Priya Kulkarni</strong>
+                <span>Homeowner · Whitefield (Sample)</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="test-top">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <span class="issue-chip">MCB Tripping</span>
+            </div>
+            <p class="quote">“The safety note reminded me to isolate the geyser switch before touching the panel. Knowing the likely cause and visit charge upfront made booking completely stress-free.”</p>
+            <div class="author">
+              <span class="author-avatar">RN</span>
+              <div>
+                <strong>Rohan Nair</strong>
+                <span>Apartment Resident · Powai (Sample)</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="test-top">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <span class="issue-chip">AC Servicing</span>
+            </div>
+            <p class="quote">“Instead of calling three technicians just to check why my AC wasn’t cooling, I got a clean summary, indicative range, and matched specialist profile in under a minute.”</p>
+            <div class="author">
+              <span class="author-avatar">SD</span>
+              <div>
+                <strong>Sneha Deshmukh</strong>
+                <span>Interior Designer · Baner (Sample)</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== FINAL CTA ======================== -->
+    <section class="section cta-section">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div class="cta-glow" aria-hidden="true"></div>
+          <div class="cta-content">
+            <span class="cta-eyebrow">Smart Home Maintenance Reimagined</span>
+            <h2>Ready to Solve Your Next Home Issue Smarter?</h2>
+            <p>Describe your household problem in the interactive demo and see how QuickSahayak guides you from symptom to trusted local specialist.</p>
+          </div>
+          <div class="cta-buttons">
+            <button type="button" class="btn btn-white btn-lg" data-scroll-to="ai-input">
+              Ask AI Assistant
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="M13 5l7 7-7 7" /></svg>
+            </button>
+            <button type="button" class="btn btn-glass btn-lg" data-book-service="General Home Inspection" data-book-cost="₹299 – ₹999">
+              Schedule Demo Booking
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#top" class="brand footer-brand-link">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="36" height="36" rx="10" fill="url(#qs-logo-grad-foot)" />
+                <path d="M9.5 17.8L18 10.5L26.5 17.8" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M12.5 16.5V24.5C12.5 25.0523 12.9477 25.5 13.5 25.5H22.5C23.0523 25.5 23.5 25.0523 23.5 24.5V16.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" />
+                <path d="M18 16L18.95 18.65L21.6 19.6L18.95 20.55L18 23.2L17.05 20.55L14.4 19.6L17.05 18.65L18 16Z" fill="#7DD3FC" />
+                <defs>
+                  <linearGradient id="qs-logo-grad-foot" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#2563EB" />
+                    <stop offset="1" stop-color="#0E347A" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name brand-name-light">Quick<span>Sahayak</span></span>
+              <span class="brand-tag brand-tag-light">AI-Powered Home Services</span>
+            </span>
+          </a>
+          <p class="footer-desc">
+            Helping homeowners diagnose everyday household problems smarter and connect with the right local service experts.
+          </p>
+          <span class="footer-demo-tag">Frontend Prototype · Sample Data Only</span>
+        </div>
+
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <a href="#ai-assistant">AI Problem Assistant</a>
+          <a href="#how-it-works">How It Works</a>
+          <a href="#professionals">Local Professionals</a>
+          <a href="#why-us">Why QuickSahayak</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="#services">Plumbing &amp; Leaks</a>
+          <a href="#services">Electrical &amp; Wiring</a>
+          <a href="#services">AC &amp; HVAC Service</a>
+          <a href="#services">Appliances &amp; Cleaning</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Get Launch Updates</h4>
+          <p class="footer-newsletter-note">Preview newsletter form (demo only, no data is sent).</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <label for="newsletterEmail" class="sr-only">Email address</label>
+            <input type="email" id="newsletterEmail" placeholder="you@example.com" required />
+            <button type="submit" class="btn btn-primary btn-sm">Notify Me</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 QuickSahayak. Built with HTML5, CSS3 &amp; Vanilla JavaScript.</p>
+        <p>Sample profiles, testimonials, and diagnostic outputs are simulated locally for preview purposes.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================== BOOKING MODAL ======================== -->
+  <div class="modal-backdrop" id="bookingModal" hidden role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow">Simulated Booking Flow</span>
+          <h3 id="bookingModalTitle">Confirm Demo Service Request</h3>
+        </div>
+        <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close booking dialog">&times;</button>
+      </div>
+
+      <div id="bookingFormWrap">
+        <div class="modal-summary-strip">
+          <div>
+            <span>Service</span>
+            <strong id="modalServiceName">Plumbing &amp; Leak Repair</strong>
+          </div>
+          <div>
+            <span>Indicative Range</span>
+            <strong id="modalServiceCost">₹450 – ₹1,200</strong>
+          </div>
+          <div>
+            <span>Specialist</span>
+            <strong id="modalProName">Auto-matched Pro</strong>
+          </div>
+        </div>
+
+        <form id="bookingForm" class="modal-form">
+          <div class="form-row-2">
+            <div class="field-group">
+              <label for="bookingName" class="field-label">Full Name</label>
+              <input type="text" id="bookingName" class="studio-input" placeholder="Your name" required />
+            </div>
+            <div class="field-group">
+              <label for="bookingPhone" class="field-label">Phone Number</label>
+              <input type="tel" id="bookingPhone" class="studio-input" placeholder="+91 98765 43210" required />
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="field-group">
+              <label for="bookingDate" class="field-label">Preferred Date</label>
+              <input type="date" id="bookingDate" class="studio-input" required />
+            </div>
+            <div class="field-group">
+              <label for="bookingSlot" class="field-label">Time Slot</label>
+              <select id="bookingSlot" class="studio-select">
+                <option>09:00 AM – 11:00 AM</option>
+                <option>11:30 AM – 01:30 PM</option>
+                <option>03:00 PM – 05:00 PM</option>
+                <option>05:30 PM – 07:30 PM</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="bookingNotes" class="field-label">Problem Summary</label>
+            <textarea id="bookingNotes" class="studio-textarea" rows="2" placeholder="Any extra details for the specialist..."></textarea>
+          </div>
+
+          <p class="modal-disclaimer">This is a frontend-only demo confirmation. No real technician is dispatched and no payment is charged.</p>
+
+          <div class="modal-actions">
+            <button type="button" class="btn btn-outline" id="cancelModalBtn">Cancel</button>
+            <button type="submit" class="btn btn-primary">Confirm Demo Request</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="booking-success" id="bookingSuccess" hidden>
+        <div class="success-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+        </div>
+        <h4>Demo Booking Preview Created</h4>
+        <p>Reference ID: <strong id="bookingRefCode">QS-DEMO-4821</strong></p>
+        <p class="success-detail" id="bookingSuccessDetail"></p>
+        <button type="button" class="btn btn-primary" id="doneModalBtn">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
